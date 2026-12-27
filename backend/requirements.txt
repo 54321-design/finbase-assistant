@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+pymupdf
+langchain-text-splitters
+chromadb
+rank-bm25
+google-genai
+python-dotenv
+pytest
+
+tokenizers<1.0
